@@ -8,7 +8,7 @@ on:
 jobs:
   wake:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45      # 8 apps; one that's asleep can take about 2-5 minutes to wake
     steps:
       - uses: actions/checkout@v7
 
