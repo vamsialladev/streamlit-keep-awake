@@ -5,7 +5,7 @@ GitHub Actions workflow.
 
 ## What it does
 
-Every 4 hours, [`keep-streamlit-awake.yml`](.github/workflows/keep-streamlit-awake.yml)
+Twice a day (05:17 and 17:17 UTC), [`keep-streamlit-awake.yml`](.github/workflows/keep-streamlit-awake.yml)
 runs [`keep_awake.py`](keep_awake.py), which opens each app listed in
 [`apps.txt`](apps.txt) in a headless Chromium browser (Playwright):
 

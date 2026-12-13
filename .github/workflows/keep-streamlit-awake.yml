@@ -2,7 +2,7 @@ name: Keep Streamlit apps awake
 
 on:
   schedule:
-    - cron: "17 */4 * * *"   # every 4 hours (apps sleep after ~12 hours idle)
+    - cron: "17 5,17 * * *"  # twice a day, 05:17 and 17:17 UTC (owner's limit: at most twice a day)
   workflow_dispatch:          # adds a "Run workflow" button for manual runs
 
 jobs:
