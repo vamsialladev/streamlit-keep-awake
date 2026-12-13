@@ -8,3 +8,12 @@ https://resort-activities-concierge.streamlit.app
 https://hotel-ops-analytics-agent.streamlit.app
 https://points-posting-explorer.streamlit.app
 https://stage11-serving-explorer.streamlit.app
+https://stage12-model-gate.streamlit.app
+https://stage13-ai-strategy.streamlit.app
+https://stage14-voice-explorer.streamlit.app
+https://stage15-model-customization.streamlit.app
+https://stage16-knowledge-explorer.streamlit.app
+https://stage17-gateway-explorer.streamlit.app
+https://stage18-guest-memory-explorer.streamlit.app
+https://stage19-small-model-routing-explorer.streamlit.app
+https://stage20-voice-receptionist-explorer.streamlit.app
