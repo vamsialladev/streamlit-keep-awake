@@ -40,7 +40,7 @@ app's title, change it here too.
 ## What it does not check
 
 - Other pages and buttons, whether figures are right (except the two listed for
-  the Stage 23 app), speed, or uptime between visits.
+  each of the Stage 23 and 25 apps), speed, or uptime between visits.
 - Exact timing. GitHub can start a scheduled run late or skip one.
 
 Three apps have a quiet mode for these visits (`?source=keepawake`), which does
