@@ -2,13 +2,21 @@ name: Keep Streamlit apps awake
 
 on:
   schedule:
-    - cron: "17 5,17 * * *"  # twice a day, 05:17 and 17:17 UTC (owner's limit: at most twice a day)
+    # Every 4 hours, at minute 37. GitHub often starts scheduled runs late, so the gap is kept far below the 12 hours
+    # after which an app sleeps. An odd minute avoids the busy start of the hour.
+    - cron: "37 */4 * * *"
   workflow_dispatch:          # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: read
+
+concurrency:              # a late run never overlaps the next one
+  group: keep-awake
 
 jobs:
   wake:
     runs-on: ubuntu-latest
-    timeout-minutes: 90      # 17 apps: about 30 s each when awake; one that's asleep can take 2-5 minutes
+    timeout-minutes: 120     # each app: about 20 s when awake, a few minutes when asleep
     steps:
       - uses: actions/checkout@v7
 
@@ -21,7 +29,7 @@ jobs:
           pip install playwright
           python -m playwright install --with-deps chromium
 
-      - name: Visit and wake apps
+      - name: Visit, wake and check apps
         run: python keep_awake.py
 
       - name: Save screenshots
