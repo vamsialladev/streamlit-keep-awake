@@ -18,3 +18,4 @@ https://stage18-guest-memory-explorer.streamlit.app | Guest Memory Results Explo
 https://stage19-small-model-routing-explorer.streamlit.app | Small Model Routing Results Explorer
 https://stage20-voice-receptionist-explorer.streamlit.app | Voice Receptionist Results Explorer
 https://stage23-ledgerline-explorer.streamlit.app | Ledgerline Results Explorer | $5,250 | 84 of 180
+https://stage25-workforce-planner-explorer.streamlit.app | Workforce Planner Results Explorer | $9,366,000 | 259 of 345
