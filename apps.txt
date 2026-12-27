@@ -21,3 +21,9 @@ https://stage23-ledgerline-explorer.streamlit.app | Ledgerline Results Explorer 
 https://stage24-dispute-agent-explorer.streamlit.app | Dispute Agent Results Explorer | 8 of 27 | $1,387
 https://stage25-workforce-planner-explorer.streamlit.app | Workforce Planner Results Explorer | $9,366,000 | 259 of 345
 https://stage26-loyalty-migration-explorer.streamlit.app | Loyalty Migration Results Explorer | 14 of 120 | $109,615
+https://stage21-investment-office-explorer.streamlit.app | AI Investment Results Explorer | 30 of 50 | $6,414,731
+https://stage22-ai-governance-explorer.streamlit.app | AI Governance Results Explorer | 98 of 100 | 8 of 10
+https://stage27-serving-economics-explorer.streamlit.app | AI Serving Costs Results Explorer | $454,200 | 0 of 6
+https://stage28-operations-desk-explorer.streamlit.app | Operations Desk Results Explorer | 1 won, 3 lost | 57 of 60
+https://stage29-ai-assurance-explorer.streamlit.app | AI Assurance Results Explorer | 98 of 100 | 8 of 10
+https://stage30-executive-office-explorer.streamlit.app | Board Results Explorer | $91,736,700 | $22,316,279
