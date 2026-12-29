@@ -27,3 +27,6 @@ https://stage27-serving-economics-explorer.streamlit.app | AI Serving Costs Resu
 https://stage28-operations-desk-explorer.streamlit.app | Operations Desk Results Explorer | 1 won, 3 lost | 57 of 60
 https://stage29-ai-assurance-explorer.streamlit.app | AI Assurance Results Explorer | 98 of 100 | 8 of 10
 https://stage30-executive-office-explorer.streamlit.app | Board Results Explorer | $91,736,700 | $22,316,279
+https://stage0-discovery-explorer.streamlit.app | Discovery Explorer | 4 of 6 | $22,000
+https://stage4-production-deployment-explorer.streamlit.app | Production Results Explorer | 26 of 39 | 33 of 39
+https://stage5-client-handoff-explorer.streamlit.app | Handoff Results Explorer | 19 of 22 | 0 of 154
